@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anuj Kumar Singh | Portfolio</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        body {
+            background: #0f172a;
+            color: #e5e7eb;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #020617;
+            padding: 20px;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: #e5e7eb;
+            text-decoration: none;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 60px 10%;
+        }
+
+        .hero {
+            text-align: center;
+            padding-top: 80px;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            color: #38bdf8;
+        }
+
+        .hero p {
+            margin-top: 10px;
+            font-size: 1.1rem;
+            color: #cbd5f5;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 10px 25px;
+            background: #38bdf8;
+            color: #020617;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        h2 {
+            color: #38bdf8;
+            margin-bottom: 20px;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #020617;
+            padding: 20px;
+            border-radius: 10px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 0 15px #38bdf8;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #020617;
+            margin-top: 50px;
+        }
+
+        a.link {
+            color: #38bdf8;
+            text-decoration: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Anuj Kumar Singh</h2>
+        <ul>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#certifications">Certifications</a></li>
+            <li><a href="#achievements">Achievements</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="hero">
+    <h1>Anuj Kumar Singh</h1>
+    <p>B.Tech CSE (AI & ML) | 1st Year | Rungta International Skill University</p>
+    <a class="btn" href="#contact">Contact Me</a>
+</section>
+
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Leadership starts with leading myself—through discipline, clarity, and consistency.
+        Coding sharpens my focus, strengthens my problem-solving mindset, and helps me build
+        solutions that empower teams. Growing every day, learning every line, and striving
+        to become a leader who inspires through action.
+    </p>
+</section>
+
+<section id="skills">
+    <h2>Technical Skills</h2>
+    <div class="grid">
+        <div class="card">C</div>
+        <div class="card">C++</div>
+        <div class="card">Python</div>
+        <div class="card">Frontend (HTML, CSS, JS)</div>
+        <div class="card">Git & GitHub</div>
+    </div>
+</section>
+
+<section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+        <div class="card">
+            <h3>Basic Programming Projects</h3>
+            <p>Projects based on C, C++, Python and Frontend concepts including logic building and UI development.</p>
+        </div>
+    </div>
+</section>
+
+<section id="certifications">
+    <h2>Certifications</h2>
+    <div class="grid">
+        <div class="card">IBM – Frontend Development</div>
+        <div class="card">University of Michigan – Python</div>
+        <div class="card">Microsoft – C++</div>
+        <div class="card">University of Illinois – Leadership</div>
+        <div class="card">Wadhwani Foundation – Ignite for Entrepreneurs</div>
+    </div>
+</section>
+
+<section id="achievements">
+    <h2>Achievements</h2>
+    <div class="grid">
+        <div class="card">🥇 Gold Medalist – Cyber Olympiad</div>
+        <div class="card">🏏 Captain – U-16 Cricket Team</div>
+        <div class="card">🚀 Leading a Startup Team</div>
+    </div>
+</section>
+
+<section id="contact">
+    <h2>Contact</h2>
+    <p>Email: <a class="link" href="mailto:anuj.kumar.singh@rungta.org">anuj.kumar.singh@rungta.org</a></p>
+    <p>LinkedIn: <a class="link" href="https://www.linkedin.com/in/anuj-kumar-singh-308188383" target="_blank">View Profile</a></p>
+    <p>GitHub: <a class="link" href="https://github.com/anujkumarsingh217" target="_blank">View Repositories</a></p>
+</section>
+
+<footer>
+    <p>© 2025 Anuj Kumar Singh | All Rights Reserved</p>
+</footer>
+
+<script>
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function (e) {
+            e.preventDefault();
+            document.querySelector(this.getAttribute('href')).scrollIntoView({
+                behavior: 'smooth'
+            });
+        });
+    });
+</script>
+
+</body>
+</html>
